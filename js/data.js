@@ -29,12 +29,13 @@ export const GAMES = [
   {
     id: 'bitlife',
     name: 'BitLife',
-    modStatus: 'outdated',
+    modStatus: 'updated',
     icon: 'https://play-lh.googleusercontent.com/OVgQx7M6lk9VcFZKIY_80siUOESLsu5gtwAKrjIruM097U-at161KrQ6Svxw3uPhY4EfKTGNrlpsd12k4TV6HA=w240-h480',
     playStoreUrl: 'https://play.google.com/store/apps/details?id=com.candywriter.bitlife',
     description: 'BitLife Android mod releases.',
     releases: [
-      { id: 'bitlife-1-7', title: 'BitLife Mod Menu 1.7', version: 'v1.7', platform: 'BitLife 3.25', date: '2026-09-23', isLatestUpdate: true, isSupported: true, changelog: [], requires: 'BitLife v3.25', downloadUrl: 'https://upfiles.com/csOo9' },
+      { id: 'bitlife-1-8', title: 'BitLife Mod Menu 1.8', version: 'v1.8', platform: 'BitLife 3.27', date: '2026-11-29', isLatestUpdate: true, isSupported: true, changelog: [], requires: 'BitLife v3.25', downloadUrl: 'https://upfiles.com/rg7s', mirrorUrl: 'https://cuty.io/e005qW5mePa9' },
+      { id: 'bitlife-1-7', title: 'BitLife Mod Menu 1.7', version: 'v1.7', platform: 'BitLife 3.25', date: '2026-09-23', isLatestUpdate: false, isSupported: true, changelog: [], requires: 'BitLife v3.25', downloadUrl: 'https://upfiles.com/csOo9' },
       { id: 'bitlife-1-61', title: 'BitLife Mod Menu 1.61', version: 'v1.61', platform: 'BitLife 3.25', date: '2026-09-20', isLatestUpdate: false, isSupported: true, changelog: [], requires: 'BitLife v3.25', downloadUrl: 'https://upfiles.com/veATNz', mirrorUrl: 'https://cuty.io/1h2fZb' },
       { id: 'bitlife-1-6', title: 'BitLife Mod Menu 1.6', version: 'v1.6', platform: 'BitLife 3.25', date: '2026-09-14', isLatestUpdate: false, isSupported: true, changelog: [], requires: 'BitLife v3.25', downloadUrl: 'https://upfiles.com/X72XeLN1', mirrorUrl: 'https://cuty.io/a6Z9Pm' },
       { id: 'bitlife-1-5', title: 'Bug Fixes', version: 'v1.5', platform: 'BitLife 3.24.6', date: '2026-09-07', isLatestUpdate: false, isSupported: true, changelog: [{ type: 'fix', text: 'Bug Fixes' }, { type: 'improve', text: 'Updated Game Version to BitLife v3.24.6' }], requires: 'BitLife v3.24.6', downloadUrl: 'https://upfiles.com/joT7Nxz', mirrorUrl: 'https://cuty.io/SctPoBMLHsTs' },
