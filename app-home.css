@@ -15,14 +15,10 @@
   box-shadow: 0 24px 60px rgba(22, 31, 48, .09);
 }
 
-.home-page .app-summary {
-  align-items: center;
-}
-
 .home-page .app-icon-image {
-  width: 138px;
-  height: 138px;
-  border-radius: 31px;
+  width: 112px;
+  height: 112px;
+  border-radius: 25px;
 }
 
 .home-page .app-summary-top h1 {
@@ -211,9 +207,9 @@ html[data-theme="dark"] .contact-links a { color: var(--text); }
   }
 
   .home-page .app-icon-image {
-    width: 92px;
-    height: 92px;
-    border-radius: 22px;
+    width: 76px;
+    height: 76px;
+    border-radius: 18px;
   }
 
   .home-page .store-actions {
