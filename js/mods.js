@@ -1,4 +1,4 @@
-import { GAMES } from "./data.js?v=20261129";
+import { GAMES } from "./data.js?v=20261129-2";
 
 const $ = (selector, root = document) => root.querySelector(selector);
 
