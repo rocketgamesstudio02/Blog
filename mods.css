@@ -60,12 +60,11 @@ html[data-theme="dark"] .back-link { color: var(--text); }
   max-height: 520px;
   object-fit: contain;
 }
+.game-status,
 .unavailable-badge {
   display: inline-flex;
   align-items: center;
-  border: 1px solid #fecaca;
-  background: #fef2f2;
-  color: #b42318;
+  border: 1px solid;
   padding: 2px 9px;
   border-radius: 999px;
   font-size: .72rem;
@@ -73,6 +72,28 @@ html[data-theme="dark"] .back-link { color: var(--text); }
   letter-spacing: .02em;
   white-space: nowrap;
 }
+.game-status--updated {
+  border-color: #a7e3bc;
+  background: #edf9f0;
+  color: #146235;
+}
+html[data-theme="dark"] .game-status--updated {
+  border-color: #367650;
+  background: #193a2b;
+  color: #a3e8bb;
+}
+.game-status--unverified {
+  border-color: var(--line-strong);
+  background: var(--panel-2);
+  color: var(--muted);
+}
+.game-status--outdated,
+.unavailable-badge {
+  border-color: #fecaca;
+  background: #fef2f2;
+  color: #b42318;
+}
+html[data-theme="dark"] .game-status--outdated,
 html[data-theme="dark"] .unavailable-badge {
   border-color: #813d44;
   background: #41212b;
@@ -109,6 +130,10 @@ html[data-theme="dark"] .unavailable-badge {
   html[data-theme="dark"] .nav-links { background: rgba(23,28,37,.98); }
   .game-preview-item { flex-basis: min(100%, 260px); }
   .theme-toggle-fab { right: 14px; bottom: 14px; width: 50px; height: 50px; }
+}
+@media (max-width: 400px) {
+  .game-card { gap: 8px; }
+  .game-card img { width: 48px; height: 48px; border-radius: 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .theme-toggle-fab { transition: none; }

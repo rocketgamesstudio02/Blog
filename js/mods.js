@@ -1,4 +1,4 @@
-import { GAMES } from "./data.js?v=20261004-2";
+import { GAMES } from "./data.js?v=20261129";
 
 const $ = (selector, root = document) => root.querySelector(selector);
 
@@ -74,6 +74,12 @@ function releaseCard(mod, game) {
   `;
 }
 
+const MOD_STATUS_LABELS = {
+  updated: "Updated",
+  outdated: "Outdated",
+  unverified: "Unverified"
+};
+
 function renderGameSelector() {
   const selector = $("#gameSelector");
   selector.innerHTML = GAMES.map((game) => `
@@ -83,6 +89,7 @@ function renderGameSelector() {
         <strong>${escapeHtml(game.name)}</strong>
         <small>${escapeHtml(game.description)}</small>
       </span>
+      <span class="game-status game-status--${escapeHtml(game.modStatus)}">${escapeHtml(MOD_STATUS_LABELS[game.modStatus])}</span>
       <span class="game-card-arrow" aria-hidden="true">›</span>
     </button>
   `).join("");

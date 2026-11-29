@@ -2,6 +2,7 @@ export const GAMES = [
   {
     id: 'altlife',
     name: 'AltLife',
+    modStatus: 'outdated',
     icon: 'https://play-lh.googleusercontent.com/Czbacld7Ha3rizssHsPDojxa5YcSlnxIqAsYttEXIKvlyH0Nto9RS8rjbUIhT7y1c3gg21__IJnMkRpoG9QJ=w240-h480',
     playStoreUrl: 'https://play.google.com/store/apps/details?id=com.QmzApps.LifeStory',
     description: 'AltLife Android mod releases.',
@@ -10,6 +11,7 @@ export const GAMES = [
   {
     id: 'ancient-life',
     name: 'Ancient Life',
+    modStatus: 'updated',
     icon: 'https://play-lh.googleusercontent.com/FpOCGWQ9y_QvzujwNiigMHwKsSbbzYiWHKtjMF37Kwd2RPQgR_Vqp-dX2ZrW51J_-au8tpb0C8d8Su8fCFFFoQ=w240-h480',
     playStoreUrl: 'https://play.google.com/store/apps/details?id=com.wingjoy.dynastyLife.inter',
     description: 'Ancient Life Android mod releases.',
@@ -18,6 +20,7 @@ export const GAMES = [
   {
     id: 'another-life',
     name: 'Another Life',
+    modStatus: 'outdated',
     icon: 'https://play-lh.googleusercontent.com/pYyr__eGv5TSaPnFFpB-G0t07RRDKNdnJ3iP1FlC-2AncdOxFJepT4WrzVaKbjY6r8c=w240-h480',
     playStoreUrl: 'https://play.google.com/store/apps/details?id=com.anotherlife.lifesimulator',
     description: 'Another Life Android mod releases.',
@@ -26,6 +29,7 @@ export const GAMES = [
   {
     id: 'bitlife',
     name: 'BitLife',
+    modStatus: 'outdated',
     icon: 'https://play-lh.googleusercontent.com/OVgQx7M6lk9VcFZKIY_80siUOESLsu5gtwAKrjIruM097U-at161KrQ6Svxw3uPhY4EfKTGNrlpsd12k4TV6HA=w240-h480',
     playStoreUrl: 'https://play.google.com/store/apps/details?id=com.candywriter.bitlife',
     description: 'BitLife Android mod releases.',
@@ -43,6 +47,7 @@ export const GAMES = [
   {
     id: 'bitlife-go',
     name: 'BitLife GO',
+    modStatus: 'unverified',
     icon: 'https://play-lh.googleusercontent.com/nJRcYEmj-b9OC9gOO-_5awhGjxEyXTKZJiV9LAMgUwvMOgk6hhrxoI4TkV1BqsZ0BT2lqF3KYMRgUd2QZukSajY=w240-h480',
     playStoreUrl: 'https://play.google.com/store/apps/details?id=com.goodgamestudios.bitlife.go.life.simulation',
     description: 'BitLife GO Android mod releases.',
@@ -51,6 +56,7 @@ export const GAMES = [
   {
     id: 'clout-life',
     name: 'Clout Life',
+    modStatus: 'outdated',
     icon: 'https://play-lh.googleusercontent.com/O2wGDKRmCrbUqcue3JojLXyW3LESimG0huGCEn1fD57PffrDpIfb7nBikPehChPiXkHyMa7nNU0LhgM3POTSilI=w240-h480',
     playStoreUrl: 'https://play.google.com/store/apps/details?id=com.cloutlife.genzlife',
     description: 'Clout Life Android mod releases.',
@@ -59,6 +65,7 @@ export const GAMES = [
   {
     id: 'kingdom-reborn',
     name: 'Kingdom Reborn',
+    modStatus: 'unverified',
     icon: 'https://play-lh.googleusercontent.com/9rDcw5EudwboNPM6PGJYETHWbD7ePjSz22mjlVM8N7N0poeBFu1hd9QH7sIKUjhvPbeQEBIxQzMiAFrsC6fjMg=w240-h480',
     playStoreUrl: 'https://play.google.com/store/apps/details?id=com.kingdomreborn.app',
     description: 'Kingdom Reborn Android mod releases.',
@@ -74,6 +81,7 @@ export const GAMES = [
   {
     id: 'relife',
     name: 'Relife',
+    modStatus: 'outdated',
     icon: 'https://play-lh.googleusercontent.com/2Vv_tiJx5BGCikSZEMRO78u9cYKBocy03sq0Sycj3UANe6f-4AXg3K5WgrAe85vx3pPadNZDd7o9XzT0aWJt=w240-h480',
     playStoreUrl: 'https://play.google.com/store/apps/details?id=com.reimer.relife',
     description: 'Relife Android mod releases.',
@@ -82,6 +90,7 @@ export const GAMES = [
   {
     id: 'verdant-life',
     name: 'Verdant Life',
+    modStatus: 'outdated',
     icon: 'https://play-lh.googleusercontent.com/GCwuMHZO68KFApx8BdxiUB7Uxy9kJvz4pMCuCEs7NMkLe5MVgBIgaU3eXZCDp57PCwdoDceTj45yU1visoTFHgY=w240-h480',
     playStoreUrl: 'https://play.google.com/store/apps/details?id=com.verdant.lifesim',
     description: 'Verdant Life Android mod releases.',
